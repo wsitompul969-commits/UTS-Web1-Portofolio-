@@ -1,0 +1,148 @@
+/* --- Reset ringan --- */
+    * {box-sizing: border-box; margin: 0; padding: 0;}
+    html,body {height:100%;}
+    body {
+      font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+      background: linear-gradient(180deg,#048d7a 0%, #048d7a 100%);
+      color: #e9e9e9;
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      line-height:1.5;
+      padding-top:72px; /* ruang untuk nav sticky */
+    }
+
+    /* --- Top navigation --- */
+    .topnav {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 72px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      backdrop-filter: blur(6px);
+      background: rgba(10,10,10,0.55);
+      border-bottom: 1px solid rgba(255,255,255,0.03);
+      z-index: 1000;
+    }
+    .nav-container {
+      width: 100%;
+      max-width: 1100px;
+      padding: 12px 20px;
+      display: flex;
+      align-items: center;
+      gap: 20px;
+    }
+    .brand {
+      margin-right: auto;
+      font-weight: 700;
+      letter-spacing: 0.6px;
+      font-size: 18px;
+      color: #fff;
+    }
+
+    .nav {
+      display:flex;
+      gap:10px;
+    }
+    .nav button {
+      background: transparent;
+      color: #d7d7d7;
+      border: 1px solid transparent;
+      padding: 8px 14px;
+      border-radius: 10px;
+      cursor: pointer;
+      font-weight: 600;
+      transition: all .18s ease;
+      font-size: 14px;
+    }
+    .nav button:hover {
+      transform: translateY(-2px);
+      color: #fff;
+      box-shadow: 0 6px 18px rgba(0,0,0,0.6);
+      border-color: rgba(255,255,255,0.04);
+    }
+    .nav button.active {
+      background: linear-gradient(90deg, rgba(255,255,255,0.06), rgba(255,255,255,0.02));
+      color: #fff;
+      border: 1px solid rgba(255,255,255,0.06);
+    }
+
+    /* --- Layout for sections --- */
+    .container {
+      max-width: 1100px;
+      margin: 36px auto;
+      padding: 30px;
+      min-height: calc(100vh - 180px);
+    }
+
+    .card {
+      background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+      border-radius: 14px;
+      padding: 28px;
+      box-shadow: 0 8px 30px rgba(0,0,0,0.6);
+      border: 1px solid rgba(255,255,255,0.03);
+    }
+
+    h1,h2 {
+      color: #fff;
+      margin-bottom: 12px;
+    }
+    p.lead {
+      color: #bdbdbd;
+      margin-bottom: 18px;
+    }
+
+    /* --- Section show/hide + animation --- */
+    .section {
+      display: none;
+      opacity: 0;
+      transform: translateY(6px);
+      transition: opacity .35s ease, transform .35s ease;
+    }
+    .section.visible {
+      display: block;
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* small visual elements */
+    .profile-grid {
+      display: grid;
+      grid-template-columns: 220px 1fr;
+      gap: 22px;
+      align-items: start;
+    }
+    .avatar {
+      width: 220px;
+      height: 220px;
+      border-radius: 14px;
+      background: linear-gradient(180deg,#222,#111);
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      font-size:28px;
+      color:#aaa;
+      border: 1px solid rgba(255,255,255,0.03);
+    }
+
+    .list {
+      display:flex;
+      flex-direction:column;
+      gap:12px;
+      margin-top:10px;
+    }
+    .list .item {
+      padding:12px;
+      border-radius:10px;
+      background: rgba(255,255,255,0.015);
+      border:1px solid rgba(255,255,255,0.02);
+    }
+
+    /* responsive */
+    @media (max-width:800px){
+      .profile-grid { grid-template-columns: 1fr; }
+      body { padding-top:90px; }
+      .nav button { padding: 8px 10px; font-size:13px; }
+    }

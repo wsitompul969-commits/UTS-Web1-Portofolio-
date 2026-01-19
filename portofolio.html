@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" type="text/css" href="style.css">
+  <title>Portofolio — Wendy</title>
+
+</head>
+<body>
+
+  <header class="topnav" role="banner" aria-label="Navigasi utama">
+    <div class="nav-container">
+      <div class="brand">Wendy Styven Sitompul — Portofolio</div>
+
+      <nav class="nav" role="navigation" aria-label="Menu utama">
+        <button data-target="home" class="active" aria-current="page">Home</button>
+        <button data-target="profile">Profile</button>
+        <button data-target="experience">Experience</button>
+        <button data-target="education">Education</button>
+        <button data-target="achievements"></button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container" id="main-content">
+    <!-- Home -->
+    <section id="home" class="card section visible" tabindex="0" aria-labelledby="home-title">
+      <h1 id="home-title">Halo — Saya [Wendy Styven Sitompul]</h1>
+      <p class="lead">Selamat datang di portofolio saya. Di sini Anda bisa melihat informasi singkat, pengalaman, pendidikan, dan pencapaian saya.</p>
+
+      <div style="display:flex;gap:18px;flex-wrap:wrap;">
+        <div style="min-width:220px;">
+          <div class="card" style="padding:18px;">
+            <h2>Kontak</h2>
+            <p class="lead" style="margin-bottom:6px">Email: wsitompul969@gmail.com</p>
+            <p class="lead">Telepon: +62 822-8658-8312</p>
+          </div>
+        </div>
+
+        <div style="flex:1;">
+          <div class="card" style="padding:18px;">
+            <h2>Ringkasan</h2>
+            <p class="lead">Saya seorang [Teknisi Jaringan] yang berpengalaman di bidang [Jaringan]. Saya suka membuat solusi yang rapi dan performa bagus.</p>
+            <p class="lead"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Profile -->
+    <section id="profile" class="card section" tabindex="0" aria-labelledby="profile-title">
+      <h1 id="profile-title">Profile</h1>
+      <div class="profile-grid">
+        <img src="boy.jpeg" alt="Foto Profil" class="avatar" />
+
+        <div>
+          <h2>Tentang Saya</h2>
+          <p class="lead">Saya mahasiswa  di univeritas Al khariyah jurusan teknik informatika, Saya juga lulusan dari SMK jurusan TKJ, dan menguasai instalasi jaringan LAN"</p>
+
+          <div class="list">
+            <div class="item"><strong>Lokasi:</strong> Cilegon, Indonesia</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience -->
+    <section id="experience" class="card section" tabindex="0" aria-labelledby="experience-title">
+      <h1 id="experience-title">Experience</h1>
+      <div class="list">
+        <div class="item">
+          <strong>Teknisi Jaringan — SMKN 1 Siatasbarita</strong>
+          <div style="font-size:13px;color:#bdbdbd;margin-top:6px"> 2019 — 2021</div>
+          <p style="margin-top:8px">Membangun Jaringan LAN di sekolah dan mempersiapkan PC saat pelaksanaa UNBK.</p>
+        </div>
+
+        <div class="item">
+          <strong>Cheker produksi — PT Mutiara Mitra Samudera </strong>
+          <div style="font-size:13px;color:#bdbdbd;margin-top:6px">Jan 2023 — sekarang</div>
+          <p style="margin-top:8px">Mengawasi hasil produksi perusahaan</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education -->
+    <section id="education" class="card section" tabindex="0" aria-labelledby="education-title">
+      <h1 id="education-title">Education</h1>
+      <div class="list">
+        <div class="item">
+          <strong>SMPN 1 PAHAE JAE</strong>
+          <div style="font-size:13px;color:#bdbdbd;margin-top:6px">2014 — 2017</div>
+          <p style="margin-top:8px"></p>
+        </div>
+        <div class="item">
+          <strong>SMKN 1 SIATAS BARITA</strong>
+          <div style="font-size:13px;color:#bdbdbd;margin-top:6px">2017 — 2020</div>
+          <p style="margin-top:8px">TEKNIK KOMPUTER & JARINGAN</p>
+        </div>
+        <div class="item">
+          <strong>SARJANA TEKNIK INFORMATIKA</strong>
+          <div style="font-size:13px;color:#bdbdbd;margin-top:6px">2023 - 2027</div>
+          <p style="margin-top:8px">TEKNIK INFORMATIKA</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Achievements -->
+    <!-- <section id="achievements" class="card section" tabindex="0" aria-labelledby="achievements-title">
+      <h1 id="achievements-title">Achievements</h1>
+      <div class="list">
+        <div class="item">
+          <strong>Juara 1 Hackathon XYZ</strong>
+          <div style="font-size:13px;color:#bdbdbd;margin-top:6px">2023</div>
+          <p style="margin-top:8px">Membangun prototipe A.I. untuk otomatisasi tugas — tim 3 orang.</p>
+        </div>
+
+        <div class="item">
+          <strong>Publikasi: "Optimasi Frontend"</strong>
+          <div style="font-size:13px;color:#bdbdbd;margin-top:6px">2022</div>
+          <p style="margin-top:8px">Artikel di blog perusahaan mengenai best practice performance.</p>
+        </div>
+      </div>
+    </section> -->
+
+  </main>
+
+  <script>
+    // Navigasi: tampilkan section yang dipilih, sembunyikan lainnya.
+    (function () {
+      const navButtons = document.querySelectorAll('.nav button');
+      const sections = document.querySelectorAll('.section');
+
+      function showSection(id, pushHash = true) {
+        sections.forEach(s => {
+          if (s.id === id) {
+            s.classList.add('visible');
+            s.setAttribute('aria-hidden', 'false');
+            // fokus untuk aksesibilitas
+            s.focus({preventScroll:true});
+          } else {
+            s.classList.remove('visible');
+            s.setAttribute('aria-hidden', 'true');
+          }
+        });
+
+        navButtons.forEach(btn => {
+          btn.classList.toggle('active', btn.dataset.target === id);
+          if (btn.dataset.target === id) {
+            btn.setAttribute('aria-current', 'page');
+          } else {
+            btn.removeAttribute('aria-current');
+          }
+        });
+
+        if (pushHash) {
+          // perbarui hash tanpa men-scroll kalau tidak perlu
+          const newHash = '#' + id;
+          if (location.hash !== newHash) {
+            history.replaceState(null, '', newHash);
+          }
+        }
+      }
+
+      // event listener
+      navButtons.forEach(btn => {
+        btn.addEventListener('click', () => {
+          showSection(btn.dataset.target);
+        });
+
+        // keyboard accessibility: Enter / Space
+        btn.addEventListener('keydown', (e) => {
+          if (e.key === 'Enter' || e.key === ' ') {
+            e.preventDefault();
+            btn.click();
+          }
+        });
+      });
+
+      // Jika ada hash di URL saat load, tunjukkan section tersebut; jika tidak, home.
+      document.addEventListener('DOMContentLoaded', () => {
+        const hash = location.hash ? location.hash.replace('#','') : 'home';
+        const targetExists = Array.from(sections).some(s => s.id === hash);
+        showSection(targetExists ? hash : 'home', false);
+      });
+
+      // dukungan back/forward (jika user mengubah hash manual)
+      window.addEventListener('hashchange', () => {
+        const hash = location.hash ? location.hash.replace('#','') : 'home';
+        const targetExists = Array.from(sections).some(s => s.id === hash);
+        showSection(targetExists ? hash : 'home', false);
+      });
+    })();
+  </script>
+
+</body>
+</html>
